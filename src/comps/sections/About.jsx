@@ -5,10 +5,10 @@ import { AnimatedIcon } from "../AnimatedIcon"
 import aboutImg from '/src/assets/about.webp';
 export const About = () => {
         const languageItems = [ "Python",  "JavaScript", "Java", "SQL",  "Swift", "R", "OCaml", "HTML & CSS","C", "React/Node"]
-        const aiMlItems = ["NLP", "Agentic AI", "PyTorch", "TensorFlow", "Keras", "scikit-learn",  "LangChain"]
-        const toolsItems = ["Figma", "Docker", "AWS", "Git/GitHub", "Jupyter", "Linux", "Jira", "Kanban"]
+        const aiMlItems = ["PyTorch", "TensorFlow", "Keras", "scikit-learn",  "LangChain", "Claude Code"]
+        const toolsItems = ["Figma", "Docker", "Git & GitHub", "Jupyter", "Linux", "Jira", "Kanban"]
     return (
-        <section id="about" className="min-h-screen flex items-center justify-center py-36">
+        <section id="about" className="flex items-center justify-center py-36">
             <TextScroll>
                 <div className="max-w-5xl mx-auto px-4">
                 <SectionHeading icon={Leaf} variant="rustle">about me</SectionHeading>
@@ -19,11 +19,11 @@ export const About = () => {
                     <img
                     src={aboutImg}
                     alt="Picture of Tanya"
-                    className="w-[clamp(280px,26vw,420px)] rounded-2xl ring-1 ring-white/10 shadow-xl shadow-[#D06224]/20 transition-all duration-300"
+                    className="w-[clamp(280px,26vw,420px)] ring-1 ring-white/10 transition-all duration-300"
                     />
                 </div>
 
-                <div className="flex-1 border-t lg:border-t-0 lg:border-l border-white/10 pt-4 lg:pt-0 lg:pl-6 space-y-12">
+                <div className="flex-1 pt-4 lg:pt-0 lg:pl-6 space-y-12">
                     <p className="text-white text-lg text-left leading-relaxed">
                     I’m a <span className="text-[#EAC891]">product-minded engineer </span> who loves defining and solving social and digital challenges through technology — 
                     most recently by designing agentic workflows for data delivery at <span className="text-[#EAC891]">Wells Fargo</span>. 

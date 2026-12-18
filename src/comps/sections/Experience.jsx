@@ -30,7 +30,7 @@ export const Experience = () => {
             role: "Course Staff - CS 4300, INFO 2950, CS 1110",
             company: "Cornell Bowers CIS",
             start: "2024",
-            end: "Present",
+            end: "2026",
             description: "Lead labs and mentor 100+ students each semester through data science and NLP coursework and final projects"
         },
         {
@@ -49,22 +49,22 @@ export const Experience = () => {
         },
     ]
     return (
-        <section id="experience" className="min-h-screen flex items-center justify-center py-36">
+        <section id="experience" className="flex items-center justify-center py-36">
             <TextScroll>
                 <div className="max-w-5xl mx-auto px-4">
                 <SectionHeading icon={TreePine} variant="sway">experience</SectionHeading>
 
-                <div className="glass rounded-xl p-8 border border-[#D06224]/10 shadow-[0_4px_30px_rgba(255,255,255,0.05)]
+                <div className="glass rounded-xl p-8 border border-[#D06224]/10 shadow-[0_2px_12px_rgba(255,255,255,0.015)]
                 hover:-translate-y-1 transition-all relative overflow-hidden mb-6">
                     <SectionHeading size="md" icon={Sprout} variant="grow">Education</SectionHeading>
                     <p className="text-gray-300 text-md">
                     <strong className="text-[#EAC891]">B.A. in CS, Minor in Linguistics</strong> — Cornell University (Aug 2023 – Dec 2026)
                     <br/>
-                    Relevant Coursework: Data Structures & Functional Programming, Algorithms, Machine Learning, Data Science, Language & Information, Syntax & Semantics, Operating Systems, Engineering Project Teams, Linear Algebra, Probability Models
+                    Relevant Coursework: Data Structures & Functional Programming, Algorithms, Machine Learning, Data Visualization, Data Science, Syntax & Semantics, Operating Systems, Engineering Project Teams, Linear Algebra, Probability Models
                     </p>
                 </div>
 
-                <div className="glass rounded-xl p-8 border border-[#D06224]/10 shadow-[0_4px_30px_rgba(255,255,255,0.05)]
+                <div className="glass rounded-xl p-8 border border-[#D06224]/10 shadow-[0_2px_12px_rgba(255,255,255,0.015)]
                 hover:-translate-y-1 transition-all relative overflow-hidden">
                     <SectionHeading size="md" icon={Bug} variant="scurry">Work Experience</SectionHeading>
                     <Timeline items={experience} />

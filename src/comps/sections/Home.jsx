@@ -17,14 +17,14 @@ export const Home = () => {
                         </h1>
 
                         <p className="text-white text-left text-[clamp(1rem,0.82rem+0.89vw,1.25rem)] mb-8 max-w-3xl">
-                            <span className="text-[#EAC891]">Creative student developer and artist at Cornell University </span> studying CS & linguistics.
-                            I design and build aesthetic, human-centered software at the intersection of technology and the humanities.
+                            <span className="text-[#EAC891]">Creative student developer and artist </span> studying CS & linguistics at Cornell.
+                            I like making aesthetic, human-centered software at the intersection of technology and the humanities.
                         </p>
                         <div className="md:hidden flex justify-center mb-8">
                             <img
                                 src={headerImg}
                                 alt="Photo of Tanya"
-                                className="w-[min(85%,26rem)] rounded-2xl ring-1 ring-white/10 shadow-2xl shadow-[#8A8635]/20"
+                                className="w-[min(85%,26rem)] ring-1 ring-white/10 shadow-2xl shadow-[#8A8635]/20"
                             />
                         </div>
                         <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
@@ -42,7 +42,7 @@ export const Home = () => {
                         <img
                             src={headerImg}
                             alt="Photo of Tanya"
-                            className="w-[clamp(220px,38vw,420px)] rounded-2xl ring-1 ring-white/10 shadow-2xl shadow-[#8A8635]/20"
+                            className="w-[clamp(220px,38vw,420px)] ring-1 ring-white/10 shadow-2xl shadow-[#8A8635]/20"
                         />
                     </div>
                 </div>
